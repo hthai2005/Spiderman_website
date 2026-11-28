@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rạp Chiếu &amp; Giờ Chiếu | Aeon Mall Bình Dương Canary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles-additions.css" />
+</head>
+
+<body>
+  <!-- Header Điều hướng chung -->
+  <header class="subpage-header">
+    <a href="index.html" class="subpage-brand">
+      <span class="subpage-brand-badge">MARVEL</span>
+      <span class="subpage-brand-sub">SPIDER-MAN FAN NIGHT</span>
+    </a>
+    <nav class="subpage-nav">
+      <a href="index.html">TRANG CHỦ</a>
+      <a href="trilogy.html">THE SPIDER-MAN TRILOGY</a>
+      <a href="cast.html">CAST</a>
+      <a href="cinemas.html" class="active">CINEMAS &amp; SHOWTIMES</a>
+      <button type="button" class="subpage-cta open-booking-btn"
+        data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX">
+        TICKET REGISTRATION ↗
+      </button>
+    </nav>
+    <button class="hamburger-btn" id="hamburgerBtn" aria-label="Mở menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer">
+    <a href="index.html">Trang chủ</a>
+    <a href="trilogy.html">The Spider-Man Trilogy</a>
+    <a href="cast.html">Cast</a>
+    <a href="cinemas.html">Cinemas &amp; Showtimes</a>
+    <button type="button" class="open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX">🎟️ Ticket Registration ↗</button>
+  </div>
+
+  <!-- Rạp chiếu & Khung giờ chiếu duy nhất tại Aeon Mall Bình Dương Canary -->
+  <section id="theaters" class="theaters-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">WATCH PARTY ĐỘC QUYỀN • 31/10 (OCT 31)</span>
+        <h2>AEON MALL BÌNH DƯƠNG CANARY</h2>
+        <p>Sự kiện Đêm Hội Người Nhện tổ chức duy nhất tại CGV Aeon Mall Bình Dương Canary. Chọn khung giờ trong ngày sự kiện để đặt ghế ngay.</p>
+      </div>
+
+      <div class="theater-grid single-theater">
+        <div class="theater-card featured-theater">
+          <div class="theater-top">
+            <span class="district-badge">Bình Dương • Ngày sự kiện 31/10</span>
+            <h3>CGV Aeon Mall Bình Dương Canary</h3>
+            <p class="theater-address">Số 1 Đại lộ Bình Dương, Khu phố Bình Giao, P. Thuận Giao, TP. Thuận An, Bình Dương</p>
+            <div class="theater-meta-pills">
+              <span class="theater-meta-pill">🎬 Phòng chiếu IMAX &amp; 2D Đặc Biệt</span>
+              <span class="theater-meta-pill">🕷️ Check-in Cosplay &amp; Photobooth</span>
+              <span class="theater-meta-pill">🎁 Quà tặng Poster Fan Night</span>
+            </div>
+            <div class="theater-map-actions">
+              <a href="https://maps.google.com/?q=Aeon+Mall+Binh+Duong+Canary" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                📍 Chỉ đường Google Maps ↗
+              </a>
+              <a href="https://maps.google.com/?q=Aeon+Mall+Binh+Duong+Canary" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                🚗 Xem trên bản đồ
+              </a>
+            </div>
+          </div>
+          <div class="seats-remaining-bar">
+            <span class="seats-remaining-label">Ghế còn trống hôm nay:</span>
+            <div class="seats-remaining-chips">
+              <span class="seats-chip seats-chip--green">09:30 — <strong>42 ghế</strong></span>
+              <span class="seats-chip seats-chip--yellow">13:30 — <strong>18 ghế</strong></span>
+              <span class="seats-chip seats-chip--green">16:30 — <strong>35 ghế</strong></span>
+              <span class="seats-chip seats-chip--red">19:30 IMAX — <strong>7 ghế</strong> 🔥</span>
+              <span class="seats-chip seats-chip--green">22:00 — <strong>28 ghế</strong></span>
+            </div>
+          </div>
+
+          <div class="showtimes">
+            <span class="showtime-label">Các khung giờ trong ngày sự kiện (31/10):</span>
+            <div class="time-chips">
+              <button class="time-chip open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary"
+                data-time="09:30 • Khai mạc">09:30 • Khai mạc &amp; Giao lưu</button>
+              <button class="time-chip open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary"
+                data-time="13:30 • 2D">13:30 • 2D Marathon</button>
+              <button class="time-chip open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary"
+                data-time="16:30 • IMAX">16:30 • IMAX</button>
+              <button class="time-chip open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary"
+                data-time="19:30 • IMAX">19:30 • Đêm hội chính (IMAX)</button>
+              <button class="time-chip open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary"
+                data-time="22:00 • Special Cut">22:00 • Special Cut</button>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary"
+            data-time="19:30 • IMAX">
+            Đăng ký vé &amp; Chọn ghế ngay ↗
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="subpage-brand-badge">MARVEL</span>
+          <span class="footer-brand-name">Spider-Man Fan Night</span>
+        </div>
+        <nav class="footer-nav">
+          <a href="trilogy.html">The Trilogy</a>
+          <a href="cast.html">Cast</a>
+          <a href="cinemas.html">Cinemas</a>
+        </nav>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-link" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-link" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V9.07a8.16 8.16 0 0 0 4.77 1.52V7.14a4.85 4.85 0 0 1-1-.45z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p>© 2026 Spider-Man Marvel Fan Event • Aeon Mall Bình Dương Canary. Thiết kế dành cho cộng đồng yêu điện ảnh Marvel.</p>
+        <button class="back-to-top" id="backToTopBtn" aria-label="Lên đầu trang">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Popup Đăng ký vé — Chọn ghế (Phong cách Figma) -->
+  <div id="bookingModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-dialog booking-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModalBtn" aria-label="Đóng">&times;</button>
+
+      <div class="modal-header">
+        <span class="eyebrow">TICKET REGISTRATION • 31/10 (OCT 31)</span>
+        <h3 id="modalTitle">ĐĂNG KÝ VÉ — CHỌN GHẾ NGỒI</h3>
+        <div class="booking-context">
+          <span id="selectedTheaterText">CGV Aeon Mall Bình Dương Canary</span>
+          <span>•</span>
+          <span id="selectedTimeText">19:30 • IMAX</span>
+        </div>
+        <div class="booking-showtime-bar">
+          <button type="button" class="modal-time-chip" data-time="09:30 • Khai mạc">09:30</button>
+          <button type="button" class="modal-time-chip" data-time="13:30 • 2D">13:30</button>
+          <button type="button" class="modal-time-chip" data-time="16:30 • IMAX">16:30</button>
+          <button type="button" class="modal-time-chip active" data-time="19:30 • IMAX">19:30 • IMAX</button>
+          <button type="button" class="modal-time-chip" data-time="22:00 • Special Cut">22:00</button>
+        </div>
+      </div>
+
+      <div class="booking-layout" id="bookingLayout">
+        <div class="booking-seat-panel">
+          <div class="cinema-screen-wrap">
+            <div class="cinema-screen">MÀN HÌNH IMAX • AEON CANARY</div>
+          </div>
+          <div id="seatMap" class="seat-map"></div>
+          <div class="seat-legend">
+            <div class="legend-item"><span class="seat-sample available"></span><span>Thường (110.000đ)</span></div>
+            <div class="legend-item"><span class="seat-sample vip"></span><span>VIP (150.000đ)</span></div>
+            <div class="legend-item"><span class="seat-sample selected"></span><span>Đang chọn</span></div>
+            <div class="legend-item"><span class="seat-sample occupied"></span><span>Đã đặt</span></div>
+          </div>
+        </div>
+
+        <div class="booking-summary-panel">
+          <h4>THÔNG TIN ĐĂNG KÝ</h4>
+          <div class="booking-field">
+            <label for="buyerName">Họ và tên</label>
+            <input type="text" id="buyerName" placeholder="Nhập họ tên của bạn..." />
+          </div>
+          <div class="booking-field">
+            <label for="buyerPhone">Số điện thoại / Email</label>
+            <input type="text" id="buyerPhone" placeholder="VD: 090x xxx xxx" />
+          </div>
+          <div class="booking-field">
+            <label>Ghế đã chọn</label>
+            <div id="selectedSeatsList" class="selected-seat-tags">
+              <span style="color: var(--text-muted); font-size: 0.85rem;">Chưa chọn ghế</span>
+            </div>
+          </div>
+          <div class="booking-price-row">
+            <span style="color: var(--text-muted); font-size: 0.9rem;">Tổng thanh toán:</span>
+            <strong id="totalPriceText" style="color: var(--gold); font-size: 1.35rem;">0đ</strong>
+          </div>
+          <button id="confirmBookingBtn" class="btn btn-primary btn-block" disabled>
+            Xác nhận đăng ký vé ↗
+          </button>
+        </div>
+      </div>
+
+      <div id="bookingSuccess" class="booking-ticket-success">
+        <span class="eyebrow">ĐĂNG KÝ THÀNH CÔNG</span>
+        <h3>VÉ ĐIỆN TỬ SPIDER-MAN FAN NIGHT</h3>
+        <div class="ticket-code-box" id="ticketCodeText">SM-000000</div>
+        <p id="ticketSuccessDetail" style="color: #cbd5e1; line-height: 1.7; margin-bottom: 1.5rem;"></p>
+        <button type="button" id="closeSuccessBtn" class="btn btn-primary btn-lg">Hoàn tất</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
