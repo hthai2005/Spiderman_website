@@ -806,8 +806,37 @@ document.querySelectorAll(".filter-chip").forEach((chip) => {
         }
       });
     },
-    { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+    { threshold: 0.14, rootMargin: '0px 0px -40px 0px' }
   );
 
   targets.forEach((el) => io.observe(el));
+})();
+
+// =========================================================
+// PC SCROLL DEPTH — Hiệu ứng chiều sâu nhẹ khi cuộn trên PC
+// =========================================================
+(function initPcScrollDepth() {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const heroImg = document.querySelector('.hero-bg-img');
+  if (!heroImg) return;
+
+  let ticking = false;
+  function updateParallax() {
+    ticking = false;
+    if (window.innerWidth <= 820) {
+      heroImg.style.transform = '';
+      return;
+    }
+    const y = window.scrollY;
+    if (y < 900) {
+      heroImg.style.transform = `translateY(${Math.round(y * 0.12)}px)`;
+    }
+  }
+
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(updateParallax);
+    }
+  }, { passive: true });
 })();

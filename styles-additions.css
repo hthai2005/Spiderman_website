@@ -894,8 +894,60 @@
   50%      { box-shadow: 0 0 24px rgba(245, 158, 11, 0.35); }
 }
 
+@keyframes ctaPulseRing {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(230, 36, 41, 0.45), 0 0 18px rgba(230, 36, 41, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(230, 36, 41, 0), 0 0 28px rgba(230, 36, 41, 0.45);
+  }
+}
+
+@keyframes titleNeonPulse {
+  0%, 100% {
+    text-shadow: 0 0 36px rgba(230, 36, 41, 0.38);
+  }
+  50% {
+    text-shadow: 0 0 68px rgba(230, 36, 41, 0.72), 0 0 24px rgba(29, 78, 216, 0.35);
+  }
+}
+
+.hero {
+  overflow: hidden;
+}
+
 .hero-art-stage {
-  animation: heroArtFade 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: heroArtFade 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hotspot-ticket,
+.hotspot-banner-ticket {
+  animation: ctaPulseRing 2.6s ease-in-out infinite;
+}
+
+.hotspot-btn {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.22s ease,
+              background 0.22s ease;
+}
+
+.hotspot-btn:hover {
+  transform: scale(1.03);
+  background: rgba(230, 36, 41, 0.14);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.65), 0 0 22px rgba(230, 36, 41, 0.55);
+}
+
+.spiderpeople-highlight {
+  animation: titleNeonPulse 3.2s ease-in-out infinite;
+}
+
+.sp-stat {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease;
+}
+
+.sp-stat:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.05);
 }
 
 .modal-backdrop.open {
@@ -965,9 +1017,9 @@
 /* Scroll Reveal */
 .reveal-on-scroll {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateY(44px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
   transition-delay: var(--reveal-delay, 0ms);
   will-change: opacity, transform;
 }
@@ -978,11 +1030,20 @@
 }
 
 .event-banner-stage.reveal-on-scroll {
-  transform: translateY(28px) scale(0.985);
+  transform: translateY(48px) scale(0.95);
+  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s ease,
+              border-color 0.35s ease;
 }
 
 .event-banner-stage.reveal-on-scroll.is-visible {
   transform: translateY(0) scale(1);
+}
+
+.event-banner-stage:hover {
+  border-color: rgba(230, 36, 41, 0.45);
+  box-shadow: 0 28px 70px rgba(230, 36, 41, 0.22), 0 24px 60px rgba(0, 0, 0, 0.65);
 }
 
 /* Synchronized cascade for bottom Spider-People section on scroll */
@@ -1074,6 +1135,9 @@
 
 @media (prefers-reduced-motion: reduce) {
   .hero-art-stage,
+  .hotspot-ticket,
+  .hotspot-banner-ticket,
+  .spiderpeople-highlight,
   .modal-backdrop.open,
   .modal-backdrop.open .modal-dialog,
   .mobile-nav-drawer.open,
