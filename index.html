@@ -15,6 +15,24 @@
 </head>
 
 <body>
+  <!-- Header Mobile/Tablet cho trang chủ (ẩn trên desktop để giữ nguyên Key Art Figma) -->
+  <header class="subpage-header home-mobile-header">
+    <a href="index.html" class="subpage-brand">
+      <span class="subpage-brand-badge">MARVEL</span>
+      <span class="subpage-brand-sub">SPIDER-MAN FAN NIGHT</span>
+    </a>
+    <button class="hamburger-btn" id="hamburgerBtn" aria-label="Mở menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer">
+    <a href="index.html">Trang chủ</a>
+    <a href="trilogy.html">The Spider-Man Trilogy</a>
+    <a href="cast.html">Cast</a>
+    <a href="cinemas.html">Cinemas &amp; Showtimes</a>
+    <button type="button" class="open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX">🎟️ Ticket Registration ↗</button>
+  </div>
+
   <!-- 1. Main Page: Cinematic Key Art 2x (Dùng chính Header & Nút bấm thiết kế trên Figma) -->
   <section id="hero" class="hero">
     <div class="hero-art-stage">
@@ -37,6 +55,15 @@
       <button type="button" class="hotspot-btn hotspot-explore open-storyline-btn" aria-label="Explore the Trilogy"
         title="Khám phá Storyline 3 Người Nhện"></button>
     </div>
+    <div class="mobile-cta-strip">
+      <button type="button" class="btn btn-primary open-booking-btn"
+        data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX">
+        🎟️ Đặt vé ngay ↗
+      </button>
+      <button type="button" class="btn btn-outline open-storyline-btn">
+        🕸️ Khám phá Storyline
+      </button>
+    </div>
   </section>
 
   <!-- 2. Banner Đêm Hội Người Nhện (đã cắt bỏ thanh navigate, giữ đúng độ nét gốc 1024px) -->
@@ -49,6 +76,15 @@
         title="Đăng ký mua vé"></button>
       <a href="trilogy.html" class="hotspot-btn hotspot-banner-explore" aria-label="Explore the Trilogy"
         title="Xem Series Phim &amp; Storyline"></a>
+    </div>
+    <div class="mobile-cta-strip mobile-cta-strip--banner">
+      <button type="button" class="btn btn-primary open-booking-btn"
+        data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX">
+        🎟️ Ticket Registration ↗
+      </button>
+      <a href="trilogy.html" class="btn btn-outline">
+        Explore the Trilogy →
+      </a>
     </div>
   </section>
 
