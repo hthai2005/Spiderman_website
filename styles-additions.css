@@ -965,9 +965,9 @@
 /* Scroll Reveal */
 .reveal-on-scroll {
   opacity: 0;
-  transform: translateY(22px);
-  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateY(24px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
   transition-delay: var(--reveal-delay, 0ms);
   will-change: opacity, transform;
 }
@@ -975,6 +975,101 @@
 .reveal-on-scroll.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+.event-banner-stage.reveal-on-scroll {
+  transform: translateY(28px) scale(0.985);
+}
+
+.event-banner-stage.reveal-on-scroll.is-visible {
+  transform: translateY(0) scale(1);
+}
+
+/* Synchronized cascade for bottom Spider-People section on scroll */
+.spiderpeople-inner.reveal-on-scroll {
+  opacity: 1;
+  transform: none;
+}
+
+.spiderpeople-inner .eyebrow,
+.spiderpeople-inner .spiderpeople-title,
+.spiderpeople-inner .spiderpeople-desc,
+.spiderpeople-inner .spiderpeople-actions,
+.spiderpeople-inner .spiderpeople-stats-bar {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.spiderpeople-inner.is-visible .eyebrow {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 40ms;
+}
+
+.spiderpeople-inner.is-visible .spiderpeople-title {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 120ms;
+}
+
+.spiderpeople-inner.is-visible .spiderpeople-desc {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 200ms;
+}
+
+.spiderpeople-inner.is-visible .spiderpeople-actions {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 280ms;
+}
+
+.spiderpeople-inner.is-visible .spiderpeople-stats-bar {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 360ms;
+}
+
+/* PC horizontal glide for Trilogy movie sections */
+@media (min-width: 901px) {
+  .movie-feature.reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+  }
+
+  .movie-feature .movie-media,
+  .movie-feature .movie-info {
+    opacity: 0;
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .movie-feature .movie-media {
+    transform: translateX(-28px);
+  }
+
+  .movie-feature .movie-info {
+    transform: translateX(28px);
+    transition-delay: 90ms;
+  }
+
+  .movie-feature.alt .movie-media {
+    transform: translateX(28px);
+    transition-delay: 90ms;
+  }
+
+  .movie-feature.alt .movie-info {
+    transform: translateX(-28px);
+    transition-delay: 0ms;
+  }
+
+  .movie-feature.is-visible .movie-media,
+  .movie-feature.is-visible .movie-info {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -988,7 +1083,14 @@
     animation: none !important;
   }
 
-  .reveal-on-scroll {
+  .reveal-on-scroll,
+  .spiderpeople-inner .eyebrow,
+  .spiderpeople-inner .spiderpeople-title,
+  .spiderpeople-inner .spiderpeople-desc,
+  .spiderpeople-inner .spiderpeople-actions,
+  .spiderpeople-inner .spiderpeople-stats-bar,
+  .movie-feature .movie-media,
+  .movie-feature .movie-info {
     opacity: 1;
     transform: none;
     transition: none;

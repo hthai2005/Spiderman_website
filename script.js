@@ -775,7 +775,7 @@ document.querySelectorAll(".filter-chip").forEach((chip) => {
 // =========================================================
 (function initScrollReveal() {
   const targets = document.querySelectorAll(
-    '.event-banner-stage, .spiderpeople-inner, .sp-stat, .section-head, .timeline-inline-card, .movie-feature, .cast-card, .theater-card'
+    '.event-banner-stage, .spiderpeople-inner, .footer-inner, .section-head, .timeline-inline-card, .movie-feature, .cast-card, .theater-card'
   );
   if (!targets.length) return;
 
@@ -784,7 +784,7 @@ document.querySelectorAll(".filter-chip").forEach((chip) => {
 
   targets.forEach((el) => {
     el.classList.add('reveal-on-scroll');
-    if (el.classList.contains('cast-card') || el.classList.contains('sp-stat')) {
+    if (el.classList.contains('cast-card')) {
       const parent = el.parentElement || document.body;
       const idx = staggerCounters.get(parent) || 0;
       staggerCounters.set(parent, idx + 1);
@@ -806,7 +806,7 @@ document.querySelectorAll(".filter-chip").forEach((chip) => {
         }
       });
     },
-    { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+    { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
   );
 
   targets.forEach((el) => io.observe(el));
