@@ -201,7 +201,7 @@ const TIMELINE_MOVIES = [
     director: "Sam Raimi",
     duration: "121 phút",
     title: "Spider-Man",
-    image: "images/raw_9.png",
+    image: "Pic_For_Trilogy/SpiderMan_1-Tobey.jpg",
     desc: "Peter Parker bị nhện biến đổi gen cắn, học được bài học 'Sức mạnh càng lớn, trách nhiệm càng cao' và đối đầu Green Goblin.",
     cast: [
       { name: "Tobey Maguire", role: "Peter Parker / Spider-Man", initials: "TM" },
@@ -221,7 +221,7 @@ const TIMELINE_MOVIES = [
     director: "Sam Raimi",
     duration: "127 phút",
     title: "Spider-Man 2",
-    image: "images/raw_8.jpeg",
+    image: "Pic_For_Trilogy/SpiderMan_2-Tobey.jpg",
     desc: "Peter giằng xé giữa cuộc sống cá nhân và sứ mệnh Người Nhện trước khi đối đầu Tiến sĩ Bạch Tuộc (Doc Ock).",
     cast: [
       { name: "Tobey Maguire", role: "Peter Parker / Spider-Man", initials: "TM" },
@@ -241,7 +241,7 @@ const TIMELINE_MOVIES = [
     director: "Sam Raimi",
     duration: "139 phút",
     title: "Spider-Man 3",
-    image: "images/raw_3.png",
+    image: "Pic_For_Trilogy/SpiderMan_3-Tobey.jpg",
     desc: "Bộ giáp cộng sinh đen Symbiote khuếch đại mặt tối của Peter khi đối mặt Sandman, New Goblin và Venom.",
     cast: [
       { name: "Tobey Maguire", role: "Peter Parker / Spider-Man", initials: "TM" },
@@ -261,7 +261,7 @@ const TIMELINE_MOVIES = [
     director: "Marc Webb",
     duration: "136 phút",
     title: "The Amazing Spider-Man",
-    image: "images/raw_9.png",
+    image: "Pic_For_Trilogy/The_Amazing_SpiderMan_1-Andrew.jpg",
     desc: "Peter lần theo bí mật chiếc cặp của cha tại Oscorp, yêu Gwen Stacy và ngăn chặn Tiến sĩ Curt Connors (The Lizard).",
     cast: [
       { name: "Andrew Garfield", role: "Peter Parker / Spider-Man", initials: "AG" },
@@ -280,7 +280,7 @@ const TIMELINE_MOVIES = [
     director: "Marc Webb",
     duration: "142 phút",
     title: "The Amazing Spider-Man 2",
-    image: "images/raw_8.jpeg",
+    image: "Pic_For_Trilogy/The_Amazing_SpiderMan_2-Andrew.jpg",
     desc: "Đối đầu Electro và Green Goblin, đồng thời trải qua mất mát lớn nhất cuộc đời tại tháp đồng hồ.",
     cast: [
       { name: "Andrew Garfield", role: "Peter Parker / Spider-Man", initials: "AG" },
@@ -369,13 +369,127 @@ const TIMELINE_MOVIES = [
       { name: "Mark Ruffalo", role: "Bruce Banner / Hulk", img: "images/raw_2.png" },
       { name: "Sadie Sink", role: "Nhân vật mới", img: "images/raw_6.png" }
     ]
+  },
+  {
+    id: "into-sv",
+    spider: "miles",
+    actor: "Miles Morales",
+    universe: "Earth-1610B",
+    year: 2018,
+    releaseOrder: 6.5,
+    storyOrder: 9.1,
+    director: "Bob Persichetti, Peter Ramsey & Rodney Rothman",
+    duration: "117 phút",
+    title: "Spider-Man: Into the Spider-Verse",
+    image: "images/miles-into-sv.jpg",
+    desc: "Cậu thiếu niên Miles Morales bị nhện phóng xạ cắn và hợp lực cùng các Người Nhện từ nhiều vũ trụ để ngăn chặn cỗ máy gia tốc của Kingpin.",
+    cast: [
+      { name: "Shameik Moore", role: "Miles Morales / Spider-Man", initials: "SM" },
+      { name: "Jake Johnson", role: "Peter B. Parker", initials: "JJ" },
+      { name: "Hailee Steinfeld", role: "Gwen Stacy / Spider-Gwen", initials: "HS" }
+    ]
+  },
+  {
+    id: "across-sv",
+    spider: "miles",
+    actor: "Miles Morales",
+    universe: "Earth-1610B",
+    year: 2023,
+    releaseOrder: 8.5,
+    storyOrder: 9.2,
+    director: "Joaquim Dos Santos, Kemp Powers & Justin K. Thompson",
+    duration: "140 phút",
+    title: "Spider-Man: Across the Spider-Verse",
+    image: "images/miles-across-sv.jpg",
+    desc: "Miles Morales du hành qua Đa vũ trụ cùng Gwen Stacy, đối đầu Hội Nhện của Miguel O'Hara để bảo vệ định mệnh gia đình mình.",
+    cast: [
+      { name: "Shameik Moore", role: "Miles Morales / Spider-Man", initials: "SM" },
+      { name: "Hailee Steinfeld", role: "Gwen Stacy / Spider-Gwen", initials: "HS" },
+      { name: "Oscar Isaac", role: "Miguel O'Hara / Spider-Man 2099", initials: "OI" }
+    ]
+  },
+  {
+    id: "spider-noir",
+    spider: "upcoming",
+    actor: "Sony Spider-Verse Live-Action",
+    universe: "Ngoại truyện / Standalone",
+    year: 2026,
+    releaseOrder: 10,
+    storyOrder: 10,
+    director: "Oren Uziel • Phil Lord & Chris Miller",
+    duration: "Series 8 tập",
+    title: "Spider-Noir (Live-Action)",
+    image: "images/upcoming-spider-noir.jpg",
+    desc: "Thuộc nhánh Sony Spider-Verse Live-Action: Nicolas Cage vào vai thám tử tư Peter Parker tại New York thập niên 1930 (Prime Video / MGM+).",
+    cast: [
+      { name: "Nicolas Cage", role: "Ben Reilly / Spider-Noir", initials: "NC" },
+      { name: "Lamorne Morris", role: "Robbie Robertson", initials: "LM" },
+      { name: "Brendan Gleeson", role: "Silvermane", initials: "BG" }
+    ]
+  },
+  {
+    id: "yfn-sm-s2",
+    spider: "upcoming",
+    actor: "Marvel Animation • MCU Multiverse",
+    universe: "Nhánh Đa Vũ Trụ MCU",
+    year: 2027,
+    releaseOrder: 11,
+    storyOrder: 11,
+    director: "Jeff Trammell",
+    duration: "13/01/2027 • Disney+",
+    title: "Your Friendly Neighborhood Spider-Man (Mùa 2)",
+    image: "images/upcoming-friendly-neighborhood.png",
+    desc: "Thuộc nhánh hoạt hình Đa vũ trụ MCU: tiếp nối hành trình Peter Parker thời niên thiếu ở dòng thời gian Norman Osborn làm cố vấn.",
+    cast: [
+      { name: "Hudson Thames", role: "Peter Parker / Spider-Man", initials: "HT" },
+      { name: "Colman Domingo", role: "Norman Osborn", initials: "CD" }
+    ]
+  },
+  {
+    id: "beyond-sv",
+    spider: "upcoming",
+    actor: "Spider-Verse Animated Trilogy",
+    universe: "Phần 3 (Kết thúc Trilogy)",
+    year: 2027,
+    releaseOrder: 12,
+    storyOrder: 12,
+    director: "Bob Persichetti & Justin K. Thompson",
+    duration: "18/06/2027 • IMAX",
+    title: "Spider-Man: Beyond the Spider-Verse",
+    image: "images/upcoming-beyond-spiderverse.jpg",
+    desc: "Hồi kết của Spider-Verse Animated Trilogy (sau Into & Across): Miles Morales kẹt tại Earth-42 đối mặt Prowler và giải cứu cha mình.",
+    cast: [
+      { name: "Shameik Moore", role: "Miles Morales", initials: "SM" },
+      { name: "Hailee Steinfeld", role: "Gwen Stacy", initials: "HS" },
+      { name: "Oscar Isaac", role: "Miguel O'Hara", initials: "OI" }
+    ]
+  },
+  {
+    id: "secret-wars",
+    spider: "upcoming",
+    actor: "MCU New Trilogy & Multiverse",
+    universe: "MCU Phase 6 Crossover",
+    year: 2027,
+    releaseOrder: 13,
+    storyOrder: 13,
+    director: "Anthony & Joe Russo",
+    duration: "17/12/2027 • Rạp",
+    title: "Avengers: Secret Wars",
+    image: "images/upcoming-secret-wars.jpg",
+    desc: "Thuộc mạch truyện MCU New Trilogy & Đa vũ trụ: đại sự kiện hội tụ tiếp nối No Way Home và Brand New Day.",
+    cast: [
+      { name: "Tom Holland", role: "Peter Parker / Spider-Man", initials: "TH" },
+      { name: "Robert Downey Jr.", role: "Doctor Doom", initials: "RD" }
+    ]
   }
 ];
 
 const UNIVERSE_LANES = [
   { key: "tobey", earth: "Earth-96283", label: "Tobey Maguire" },
   { key: "andrew", earth: "Earth-120703", label: "Andrew Garfield" },
-  { key: "tom", earth: "Earth-199999 • MCU", label: "Tom Holland" }
+  { key: "tom", earth: "Earth-199999 • MCU", label: "Tom Holland" },
+  { key: "miles", earth: "Earth-1610B • Spider-Verse", label: "Miles Morales" },
+  { key: "upcoming", earth: "2026–2027", label: "Upcoming Slate" }
 ];
 
 const storylineModal = document.getElementById("storylineModal");
@@ -401,8 +515,12 @@ let activeTimelineMovieId = "sm1";
 function getFilteredSortedMovies() {
   const filtered =
     currentSpiderFilter === "all"
-      ? TIMELINE_MOVIES
-      : TIMELINE_MOVIES.filter((m) => m.spider === currentSpiderFilter || m.id === "nwh");
+      ? TIMELINE_MOVIES.filter((m) => m.spider !== "upcoming")
+      : currentSpiderFilter === "upcoming"
+        ? TIMELINE_MOVIES.filter((m) => m.spider === "upcoming")
+        : currentSpiderFilter === "miles"
+          ? TIMELINE_MOVIES.filter((m) => m.spider === "miles" || m.id === "beyond-sv")
+          : TIMELINE_MOVIES.filter((m) => m.spider === currentSpiderFilter || m.id === "nwh");
 
   return [...filtered].sort((a, b) =>
     currentStoryOrder === "release" ? a.releaseOrder - b.releaseOrder : a.storyOrder - b.storyOrder
@@ -437,34 +555,71 @@ function renderStoryline() {
   storylineLanesEl.innerHTML = "";
   let stepCounter = 0;
 
-      const lanesToRender =
-        currentSpiderFilter === "all"
-          ? UNIVERSE_LANES
-          : UNIVERSE_LANES.filter((l) => l.key === currentSpiderFilter);
+  if (currentStoryOrder === "story" && currentSpiderFilter === "all") {
+    const laneEl = document.createElement("div");
+    laneEl.className = "universe-lane lane-story";
 
-      lanesToRender.forEach((lane) => {
-        const laneMovies = list.filter((m) =>
-          currentSpiderFilter === "all" ? m.spider === lane.key : true
-        );
-        if (laneMovies.length === 0) return;
+    const labelEl = document.createElement("div");
+    labelEl.className = "lane-label";
+    labelEl.innerHTML = `<span class="lane-label-earth">MULTIVERSE</span><h5>STORY ORDER</h5>`;
+    laneEl.appendChild(labelEl);
 
-        const laneEl = document.createElement("div");
-        laneEl.className = `universe-lane lane-${lane.key}`;
+    const nodesWrap = document.createElement("div");
+    nodesWrap.className = "lane-nodes";
 
-        const labelEl = document.createElement("div");
-        labelEl.className = "lane-label";
-        labelEl.innerHTML = `<span class="lane-label-earth">${lane.earth}</span><h5>${lane.label}</h5>`;
-        laneEl.appendChild(labelEl);
+    list.forEach((movie) => {
+      stepCounter += 1;
+      const isActive = movie.id === activeTimelineMovieId;
+      const node = document.createElement("div");
+      node.className = `explore-node ${isActive ? "active" : ""} ${movie.isConvergence ? "is-convergence" : ""}`;
+      node.innerHTML = `
+        <span class="explore-node-step">${stepCounter}</span>
+        <span class="explore-node-tag">${movie.isConvergence ? "MULTIVERSE" : `${movie.actor.split(" ")[0].toUpperCase()} • ${movie.year}`}</span>
+        <img src="${movie.image}" alt="${movie.title}" />
+        <div class="explore-node-body">
+          <span class="explore-node-year">${movie.year} • ${movie.duration}</span>
+          <div class="explore-node-title">${movie.title}</div>
+        </div>
+      `;
+      node.addEventListener("click", () => {
+        activeTimelineMovieId = movie.id;
+        renderStoryline();
+        updateStoryDetail(movie);
+      });
+      nodesWrap.appendChild(node);
+    });
 
-        const nodesWrap = document.createElement("div");
-        nodesWrap.className = "lane-nodes";
+    laneEl.appendChild(nodesWrap);
+    storylineLanesEl.appendChild(laneEl);
+  } else {
+    const lanesToRender =
+      currentSpiderFilter === "all"
+        ? UNIVERSE_LANES
+        : UNIVERSE_LANES.filter((l) => l.key === currentSpiderFilter);
 
-        laneMovies.forEach((movie) => {
-          stepCounter += 1;
-          const isActive = movie.id === activeTimelineMovieId;
-          const node = document.createElement("div");
-          node.className = `explore-node ${isActive ? "active" : ""} ${movie.isConvergence ? "is-convergence" : ""}`;
-          node.innerHTML = `
+    lanesToRender.forEach((lane) => {
+      const laneMovies = list.filter((m) =>
+        currentSpiderFilter === "all" ? m.spider === lane.key : true
+      );
+      if (laneMovies.length === 0) return;
+
+      const laneEl = document.createElement("div");
+      laneEl.className = `universe-lane lane-${lane.key}`;
+
+      const labelEl = document.createElement("div");
+      labelEl.className = "lane-label";
+      labelEl.innerHTML = `<span class="lane-label-earth">${lane.earth}</span><h5>${lane.label}</h5>`;
+      laneEl.appendChild(labelEl);
+
+      const nodesWrap = document.createElement("div");
+      nodesWrap.className = "lane-nodes";
+
+      laneMovies.forEach((movie) => {
+        stepCounter += 1;
+        const isActive = movie.id === activeTimelineMovieId;
+        const node = document.createElement("div");
+        node.className = `explore-node ${isActive ? "active" : ""} ${movie.isConvergence ? "is-convergence" : ""}`;
+        node.innerHTML = `
         <span class="explore-node-step">${stepCounter}</span>
         <span class="explore-node-tag">${movie.isConvergence ? "MULTIVERSE" : movie.year}</span>
         <img src="${movie.image}" alt="${movie.title}" />
@@ -473,17 +628,18 @@ function renderStoryline() {
           <div class="explore-node-title">${movie.title}</div>
         </div>
       `;
-          node.addEventListener("click", () => {
-            activeTimelineMovieId = movie.id;
-            renderStoryline();
-            updateStoryDetail(movie);
-          });
-          nodesWrap.appendChild(node);
+        node.addEventListener("click", () => {
+          activeTimelineMovieId = movie.id;
+          renderStoryline();
+          updateStoryDetail(movie);
         });
-
-        laneEl.appendChild(nodesWrap);
-        storylineLanesEl.appendChild(laneEl);
+        nodesWrap.appendChild(node);
       });
+
+      laneEl.appendChild(nodesWrap);
+      storylineLanesEl.appendChild(laneEl);
+    });
+  }
 
       const activeMovie = list.find((m) => m.id === activeTimelineMovieId) || list[0];
       if (activeMovie) updateStoryDetail(activeMovie);
