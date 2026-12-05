@@ -841,3 +841,164 @@
     bottom: 22px;
   }
 }
+
+/* =========================================================
+   ANIMATIONS & MICRO-INTERACTIONS
+   ========================================================= */
+@keyframes modalFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes modalSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes drawerSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes seatPop {
+  0%   { transform: scale(0.88); }
+  55%  { transform: scale(1.14); }
+  100% { transform: scale(1); }
+}
+
+@keyframes heroArtFade {
+  from {
+    opacity: 0;
+    transform: scale(1.015);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes ticketGlow {
+  0%, 100% { box-shadow: 0 0 0 rgba(245, 158, 11, 0.15); }
+  50%      { box-shadow: 0 0 24px rgba(245, 158, 11, 0.35); }
+}
+
+.hero-art-stage {
+  animation: heroArtFade 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.modal-backdrop.open {
+  animation: modalFadeIn 0.22s ease both;
+}
+
+.modal-backdrop.open .modal-dialog {
+  animation: modalSlideUp 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.mobile-nav-drawer.open {
+  animation: drawerSlideDown 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.seat.selected {
+  animation: seatPop 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.booking-ticket-success.show {
+  animation: fadeInUp 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.booking-ticket-success.show .ticket-code-box {
+  animation: ticketGlow 2.4s ease-in-out infinite;
+}
+
+/* Tactile button & chip feedback */
+.btn:active:not(:disabled),
+.subpage-cta:active,
+.filter-chip:active,
+.modal-time-chip:active,
+.time-chip:active {
+  transform: scale(0.97);
+}
+
+.time-chip:hover {
+  transform: translateY(-2px);
+}
+
+.movie-media img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.movie-media:hover img {
+  transform: scale(1.035);
+}
+
+.cast-card {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.28s ease,
+              box-shadow 0.28s ease;
+}
+
+.cast-card:hover {
+  border-color: rgba(230, 36, 41, 0.45);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45);
+}
+
+.cast-card img {
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cast-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Scroll Reveal */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-art-stage,
+  .modal-backdrop.open,
+  .modal-backdrop.open .modal-dialog,
+  .mobile-nav-drawer.open,
+  .seat.selected,
+  .booking-ticket-success.show,
+  .booking-ticket-success.show .ticket-code-box {
+    animation: none !important;
+  }
+
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .movie-media img,
+  .cast-card,
+  .cast-card img,
+  .btn,
+  .time-chip {
+    transition: none;
+  }
+}

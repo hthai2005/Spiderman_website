@@ -673,6 +673,7 @@ document.querySelectorAll(".filter-chip").forEach((chip) => {
         const films = card.dataset.castFilm || '';
         if (filter === 'all' || films.includes(filter)) {
           card.style.display = '';
+          card.classList.add('is-visible');
           card.style.animation = 'fadeInUp 0.3s ease both';
         } else {
           card.style.display = 'none';
@@ -767,4 +768,46 @@ document.querySelectorAll(".filter-chip").forEach((chip) => {
   const observer = new MutationObserver(updateProgress);
   const lanes = document.getElementById('storylineLanes');
   if (lanes) observer.observe(lanes, { childList: true, subtree: false });
+})();
+
+// =========================================================
+// SCROLL REVEAL — Hiệu ứng xuất hiện mượt khi cuộn trang
+// =========================================================
+(function initScrollReveal() {
+  const targets = document.querySelectorAll(
+    '.event-banner-stage, .spiderpeople-inner, .sp-stat, .section-head, .timeline-inline-card, .movie-feature, .cast-card, .theater-card'
+  );
+  if (!targets.length) return;
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const staggerCounters = new Map();
+
+  targets.forEach((el) => {
+    el.classList.add('reveal-on-scroll');
+    if (el.classList.contains('cast-card') || el.classList.contains('sp-stat')) {
+      const parent = el.parentElement || document.body;
+      const idx = staggerCounters.get(parent) || 0;
+      staggerCounters.set(parent, idx + 1);
+      el.style.setProperty('--reveal-delay', `${Math.min(idx % 6, 5) * 65}ms`);
+    }
+  });
+
+  if (prefersReduced || !('IntersectionObserver' in window)) {
+    targets.forEach((el) => el.classList.add('is-visible'));
+    return;
+  }
+
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+  );
+
+  targets.forEach((el) => io.observe(el));
 })();
