@@ -10,8 +10,8 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
-  <link rel="stylesheet" href="styles-additions.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="styles-additions.css?v=7" />
 </head>
 
 <body>
@@ -32,7 +32,13 @@
         title="Go to Main Event"></a>
       <!-- 2 nút CTA chính trên Poster -->
       <a href="main-event.html" class="hotspot-btn hotspot-banner-ticket hotspot-poster-cta" aria-label="Go to Main Event"
-        title="Go to Main Event">GO TO MAIN EVENT ↗</a>
+        title="Go to Main Event">
+        <span>GO TO MAIN EVENT</span>
+        <svg class="poster-cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="7" y1="17" x2="17" y2="7"></line>
+          <polyline points="7 7 17 7 17 17"></polyline>
+        </svg>
+      </a>
       <a href="trilogy.html" class="hotspot-btn hotspot-banner-explore" aria-label="Explore the Trilogy"
         title="Xem Series Phim &amp; Storyline"></a>
     </div>
