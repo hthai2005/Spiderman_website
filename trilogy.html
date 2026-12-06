@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8" />
@@ -15,48 +15,53 @@
 </head>
 
 <body>
-  <!-- Header Điều hướng chung -->
+  <!-- Shared Navigation Header -->
   <header class="subpage-header">
     <a href="index.html" class="subpage-brand">
       <span class="subpage-brand-badge">MARVEL</span>
       <span class="subpage-brand-sub">SPIDER-MAN FAN NIGHT</span>
     </a>
     <nav class="subpage-nav">
-      <a href="index.html">TRANG CHỦ</a>
+      <a href="index.html">HOME</a>
       <a href="trilogy.html" class="active">THE SPIDER-MAN TRILOGY</a>
       <a href="cast.html">CAST</a>
       <a href="cinemas.html">CINEMAS &amp; SHOWTIMES</a>
-      <button type="button" class="subpage-cta open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary"
+      <button type="button" class="subpage-cta open-booking-btn" data-theater="CGV Aeon Mall Binh Duong Canary"
         data-time="19:30 • IMAX">
         TICKET REGISTRATION ↗
       </button>
     </nav>
-    <button class="hamburger-btn" id="hamburgerBtn" aria-label="Mở menu" aria-expanded="false">
+    <button class="hamburger-btn" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </header>
   <div class="mobile-nav-drawer" id="mobileNavDrawer">
-    <a href="index.html">Trang chủ</a>
+    <a href="index.html">Home</a>
     <a href="trilogy.html">The Spider-Man Trilogy</a>
     <a href="cast.html">Cast</a>
     <a href="cinemas.html">Cinemas &amp; Showtimes</a>
-    <button type="button" class="open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX">🎟️ Ticket Registration ↗</button>
+    <button type="button" class="open-booking-btn" data-theater="CGV Aeon Mall Binh Duong Canary" data-time="19:30 • IMAX">🎟️ Ticket Registration ↗</button>
   </div>
 
-  <!-- 1. Multiverse Timeline Explore Mode (tích hợp trực tiếp trên trang Trilogy) -->
+  <!-- 1. Multiverse Timeline Explore Mode -->
   <section id="timeline" class="timeline-section">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow">EXPLORE MODE • 3 THẾ HỆ NGƯỜI NHỆN</span>
+        <span class="eyebrow">EXPLORE MODE • 3 GENERATIONS OF SPIDER-MAN</span>
         <h2>THE SPIDER-MAN MULTIVERSE TIMELINE</h2>
-        <p>Khám phá dòng thời gian của Tobey Maguire, Andrew Garfield và Tom Holland trước khi bước vào đêm hội.</p>
+        <p>Explore the timelines of Tobey Maguire, Andrew Garfield, and Tom Holland before the fan night begins.</p>
       </div>
 
       <div class="timeline-inline-card">
         <div class="storyline-header">
           <div class="storyline-filter-bar">
+<<<<<<< HEAD
             <span class="filter-label">Lọc theo Người Nhện:</span>
             <button type="button" class="filter-chip active" data-spider="all">Tất cả (4 Spider-Men)</button>
+=======
+            <span class="filter-label">Filter by Spider-Man:</span>
+            <button type="button" class="filter-chip active" data-spider="all">All (3 Spider-Men)</button>
+>>>>>>> ea4d880 (no message)
             <button type="button" class="filter-chip" data-spider="tobey">Tobey Maguire</button>
             <button type="button" class="filter-chip" data-spider="andrew">Andrew Garfield</button>
             <button type="button" class="filter-chip" data-spider="tom">Tom Holland (MCU)</button>
@@ -64,7 +69,7 @@
             <button type="button" class="filter-chip" data-spider="upcoming">Upcoming</button>
           </div>
           <div class="storyline-toolbar-right">
-            <div class="order-switch" role="group" aria-label="Thứ tự thời gian">
+            <div class="order-switch" role="group" aria-label="Timeline order">
               <button type="button" class="order-btn active" data-story-order="release">Release Order</button>
               <button type="button" class="order-btn" data-story-order="story">Story Order</button>
             </div>
@@ -77,21 +82,21 @@
         </div>
 
         <div class="storyline-canvas-wrap" id="storylineCanvasWrap">
-          <button class="canvas-nav-btn left" id="canvasNavLeft" aria-label="Cuộn trái">
+          <button class="canvas-nav-btn left" id="canvasNavLeft" aria-label="Scroll left">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
           </button>
-          <button class="canvas-nav-btn right" id="canvasNavRight" aria-label="Cuộn phải">
+          <button class="canvas-nav-btn right" id="canvasNavRight" aria-label="Scroll right">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
           </button>
-          <button class="canvas-nav-btn up" id="canvasNavUp" aria-label="Cuộn lên">
+          <button class="canvas-nav-btn up" id="canvasNavUp" aria-label="Scroll up">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
           </button>
-          <button class="canvas-nav-btn down" id="canvasNavDown" aria-label="Cuộn xuống">
+          <button class="canvas-nav-btn down" id="canvasNavDown" aria-label="Scroll down">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="canvas-drag-hint" id="canvasDragHint">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            KÉO ĐỂ KHÁM PHÁ
+            DRAG TO EXPLORE
           </div>
           <div class="storyline-canvas" id="storylineCanvas">
             <div class="explore-timeline-track" id="storylineLanes"></div>
@@ -105,10 +110,10 @@
           <div class="storyline-detail-bar" id="storylineDetailBar">
             <div class="storyline-detail-top">
               <div class="detail-badge" id="storyDetailUniverse">2002 • TOBEY MAGUIRE</div>
-              <div class="storyline-detail-meta" id="storyDetailMeta">Đạo diễn: Sam Raimi • 121 phút</div>
+              <div class="storyline-detail-meta" id="storyDetailMeta">Director: Sam Raimi • 121 min</div>
             </div>
             <h4 id="storyDetailTitle">Spider-Man (2002)</h4>
-            <p id="storyDetailDesc">Chọn một bộ phim trên dòng thời gian để xem chi tiết.</p>
+            <p id="storyDetailDesc">Select a movie on the timeline to view details.</p>
             <div class="storyline-cast-strip" id="storyDetailCast"></div>
           </div>
           <div class="storyline-nav-btns">
@@ -120,42 +125,40 @@
     </div>
   </section>
 
-  <!-- 2. Series Phim Spider-Man Marvel (4 Sections) -->
+  <!-- 2. Marvel Spider-Man Film Series (4 Sections) -->
   <section id="movies" class="movies-section">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">MARVEL CINEMATIC UNIVERSE</span>
-        <h2>SERIES PHIM NGƯỜI NHỆN</h2>
-        <p>4 phần phim trọng tâm tạo nên huyền thoại Peter Parker trong vũ trụ điện ảnh Marvel.</p>
+        <h2>SPIDER-MAN FILM SERIES</h2>
+        <p>The four pivotal chapters that shaped Peter Parker's legend in the Marvel Cinematic Universe.</p>
       </div>
     </div>
 
-    <!-- Phim 1 -->
+    <!-- Film 1 -->
     <article class="movie-feature">
       <div class="container movie-grid">
         <div class="movie-media">
           <img src="images/raw_9.png" alt="Spider-Man Homecoming" />
-          <span class="movie-year">2017 • PHẦN 1</span>
-          <a href="https://www.youtube.com/watch?v=rk-dF1lIbIg" target="_blank" rel="noopener" class="movie-trailer-btn" aria-label="Xem trailer Homecoming">
+          <span class="movie-year">2017 • PART 1</span>
+          <a href="https://www.youtube.com/watch?v=rk-dF1lIbIg" target="_blank" rel="noopener" class="movie-trailer-btn" aria-label="Watch Homecoming trailer">
             <span class="trailer-play-icon">▶</span> Watch Trailer
           </a>
         </div>
         <div class="movie-info">
           <h3>SPIDER-MAN: HOMECOMING</h3>
-          <p class="movie-tagline">"Cậu nhóc Queens bước chân vào thế giới Avengers."</p>
+          <p class="movie-tagline">"A kid from Queens steps into the world of the Avengers."</p>
           <p class="movie-summary">
-            Sau trận chiến tại sân bay Berlin trong <em>Captain America: Civil War</em>, Peter Parker trở về cuộc sống
-            học sinh trung học dưới sự giám sát của Tony Stark. Khi tên phản diện Vulture xuất hiện với vũ khí công nghệ
-            Chitauri, Peter phải chứng minh mình xứng đáng với bộ giáp Người Nhện thực thụ.
+            After the Berlin airport battle in <em>Captain America: Civil War</em>, Peter Parker returns to high school life under Tony Stark's watchful eye. When the Vulture emerges wielding Chitauri tech weapons, Peter must prove he is worthy of the Spider-Man suit.
           </p>
           <ul class="movie-stats">
-            <li><strong>Thời lượng:</strong> 133 phút</li>
-            <li><strong>Đạo diễn:</strong> Jon Watts</li>
-            <li><strong>Điểm nhấn:</strong> Sự trưởng thành đầu đời &amp; màn đối đầu trên máy bay Stark</li>
+            <li><strong>Runtime:</strong> 133 min</li>
+            <li><strong>Director:</strong> Jon Watts</li>
+            <li><strong>Highlight:</strong> Coming-of-age growth &amp; the Stark cargo plane showdown</li>
           </ul>
           <div class="movie-actions">
-            <button type="button" class="btn btn-primary open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary" data-time="13:30 • 2D">
-              🎟️ Đặt vé suất này ↗
+            <button type="button" class="btn btn-primary open-booking-btn" data-theater="CGV Aeon Mall Binh Duong Canary" data-time="13:30 • 2D">
+              🎟️ Book This Screening ↗
             </button>
             <a href="https://www.youtube.com/watch?v=rk-dF1lIbIg" target="_blank" rel="noopener" class="btn btn-outline">
               ▶ Trailer
@@ -165,25 +168,23 @@
       </div>
     </article>
 
-    <!-- Phim 2 -->
+    <!-- Film 2 -->
     <article class="movie-feature alt">
       <div class="container movie-grid">
         <div class="movie-info">
           <h3>SPIDER-MAN: FAR FROM HOME</h3>
-          <p class="movie-tagline">"Chuyến du lịch châu Âu biến thành cuộc chiến bảo vệ sự thật."</p>
+          <p class="movie-tagline">"A European school trip turns into a battle for the truth."</p>
           <p class="movie-summary">
-            Vẫn còn đau buồn sau sự ra đi của Tony Stark, Peter cùng bạn bè đi dã ngoại tại châu Âu. Tại đây, cậu bị
-            Nick Fury kéo vào nhiệm vụ đối đầu các sinh vật Nguyên Tố cùng Mysterio — kẻ mang đến cú lừa ngoạn mục nhất
-            lịch sử MCU và làm lộ danh tính của Người Nhện.
+            Still grieving the loss of Tony Stark, Peter joins his classmates on a European field trip. Nick Fury recruits him to face the Elementals alongside Mysterio — who orchestrates one of the biggest twists in MCU history and exposes Spider-Man's identity.
           </p>
           <ul class="movie-stats">
-            <li><strong>Thời lượng:</strong> 129 phút</li>
-            <li><strong>Đạo diễn:</strong> Jon Watts</li>
-            <li><strong>Điểm nhấn:</strong> Ảo ảnh Mysterio &amp; cái kết chấn động tại New York</li>
+            <li><strong>Runtime:</strong> 129 min</li>
+            <li><strong>Director:</strong> Jon Watts</li>
+            <li><strong>Highlight:</strong> Mysterio's illusions &amp; the shocking New York finale</li>
           </ul>
           <div class="movie-actions">
-            <button type="button" class="btn btn-primary open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary" data-time="13:30 • 2D">
-              🎟️ Đặt vé suất này ↗
+            <button type="button" class="btn btn-primary open-booking-btn" data-theater="CGV Aeon Mall Binh Duong Canary" data-time="13:30 • 2D">
+              🎟️ Book This Screening ↗
             </button>
             <a href="https://www.youtube.com/watch?v=Nt9L1jCKGnE" target="_blank" rel="noopener" class="btn btn-outline">
               ▶ Trailer
@@ -192,40 +193,38 @@
         </div>
         <div class="movie-media">
           <img src="images/raw_8.jpeg" alt="Spider-Man Far From Home" />
-          <span class="movie-year">2019 • PHẦN 2</span>
-          <a href="https://www.youtube.com/watch?v=Nt9L1jCKGnE" target="_blank" rel="noopener" class="movie-trailer-btn" aria-label="Xem trailer Far From Home">
+          <span class="movie-year">2019 • PART 2</span>
+          <a href="https://www.youtube.com/watch?v=Nt9L1jCKGnE" target="_blank" rel="noopener" class="movie-trailer-btn" aria-label="Watch Far From Home trailer">
             <span class="trailer-play-icon">▶</span> Watch Trailer
           </a>
         </div>
       </div>
     </article>
 
-    <!-- Phim 3 -->
+    <!-- Film 3 -->
     <article class="movie-feature">
       <div class="container movie-grid">
         <div class="movie-media">
           <img src="images/raw_10.png" alt="Spider-Man No Way Home" />
-          <span class="movie-year">2021 • PHẦN 3</span>
-          <a href="https://www.youtube.com/watch?v=JfVOs4VSpmA" target="_blank" rel="noopener" class="movie-trailer-btn" aria-label="Xem trailer No Way Home">
+          <span class="movie-year">2021 • PART 3</span>
+          <a href="https://www.youtube.com/watch?v=JfVOs4VSpmA" target="_blank" rel="noopener" class="movie-trailer-btn" aria-label="Watch No Way Home trailer">
             <span class="trailer-play-icon">▶</span> Watch Trailer
           </a>
         </div>
         <div class="movie-info">
           <h3>SPIDER-MAN: NO WAY HOME</h3>
-          <p class="movie-tagline">"Ba thế hệ Người Nhện cùng hội tụ giải cứu Đa Vũ Trụ."</p>
+          <p class="movie-tagline">"Three generations of Spider-Man unite to save the Multiverse."</p>
           <p class="movie-summary">
-            Khi danh tính bị phơi bày, Peter tìm đến Doctor Strange để thực hiện câu thần chú khiến cả thế giới quên đi
-            bí mật. Phép thuật trục trặc đã kéo hàng loạt ác nhân từ các vũ trụ khác đến, buộc ba phiên bản Người Nhện
-            phải sát cánh chiến đấu tại Tượng Nữ Thần Tự Do.
+            With his secret identity revealed, Peter turns to Doctor Strange for a spell to make the world forget. When the spell goes wrong, villains from alternate universes pour in — forcing three Spider-Men to stand together at the Statue of Liberty.
           </p>
           <ul class="movie-stats">
-            <li><strong>Thời lượng:</strong> 148 phút</li>
-            <li><strong>Đạo diễn:</strong> Jon Watts</li>
-            <li><strong>Điểm nhấn:</strong> Màn hội ngộ lịch sử của 3 Spider-Man</li>
+            <li><strong>Runtime:</strong> 148 min</li>
+            <li><strong>Director:</strong> Jon Watts</li>
+            <li><strong>Highlight:</strong> The historic reunion of 3 Spider-Men</li>
           </ul>
           <div class="movie-actions">
-            <button type="button" class="btn btn-primary open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX">
-              🎟️ Đặt vé suất chính ↗
+            <button type="button" class="btn btn-primary open-booking-btn" data-theater="CGV Aeon Mall Binh Duong Canary" data-time="19:30 • IMAX">
+              🎟️ Book Main Event ↗
             </button>
             <a href="https://www.youtube.com/watch?v=JfVOs4VSpmA" target="_blank" rel="noopener" class="btn btn-outline">
               ▶ Trailer
@@ -235,32 +234,30 @@
       </div>
     </article>
 
-    <!-- Phim 4 -->
+    <!-- Film 4 -->
     <article class="movie-feature alt">
       <div class="container movie-grid">
         <div class="movie-info">
           <h3>SPIDER-MAN: BRAND NEW DAY</h3>
-          <p class="movie-tagline">"Khởi đầu mới cô độc nhưng kiên cường của Peter Parker."</p>
+          <p class="movie-tagline">"A solitary yet resilient new beginning for Peter Parker."</p>
           <p class="movie-summary">
-            Sau khi cả thế giới quên hoàn toàn cái tên Peter Parker, Người Nhện quay lại làm người hùng đường phố đúng
-            nghĩa tại New York — tự may trang phục vải xanh đỏ cổ điển, đối mặt với những thế lực ngầm mới và viết tiếp
-            chương mới cho hành trình siêu anh hùng.
+            After the entire world forgets Peter Parker's name, Spider-Man returns to being a true street-level hero in New York — stitching a classic red-and-blue suit, confronting new underworld threats, and writing the next chapter of his journey.
           </p>
           <ul class="movie-stats">
-            <li><strong>Định dạng:</strong> Special Cut / Fan Tribute</li>
-            <li><strong>Trạng thái:</strong> Suất chiếu đặc biệt tại sự kiện</li>
-            <li><strong>Điểm nhấn:</strong> Tôn vinh tinh thần nguyên bản của Spider-Man</li>
+            <li><strong>Format:</strong> Special Cut / Fan Tribute</li>
+            <li><strong>Status:</strong> Exclusive Fan Event Screening</li>
+            <li><strong>Highlight:</strong> Celebrating the classic spirit of Spider-Man</li>
           </ul>
           <div class="movie-actions">
-            <button type="button" class="btn btn-primary open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary" data-time="22:00 • Special Cut">
-              🎟️ Đặt vé Special Cut ↗
+            <button type="button" class="btn btn-primary open-booking-btn" data-theater="CGV Aeon Mall Binh Duong Canary" data-time="22:00 • Special Cut">
+              🎟️ Book Special Cut ↗
             </button>
-            <span class="movie-coming-badge">🔴 Sắp ra mắt</span>
+            <span class="movie-coming-badge">🔴 Coming Soon</span>
           </div>
         </div>
         <div class="movie-media">
           <img src="images/raw_3.png" alt="Spider-Man Brand New Day" />
-          <span class="movie-year">2026 • PHẦN 4</span>
+          <span class="movie-year">2026 • PART 4</span>
           <span class="movie-trailer-btn movie-trailer-btn--soon">🔴 Coming Soon</span>
         </div>
       </div>
@@ -288,26 +285,26 @@
       </div>
       <div class="footer-divider"></div>
       <div class="footer-bottom">
-        <p>© 2026 Spider-Man Marvel Fan Event • Aeon Mall Bình Dương Canary. Thiết kế dành cho cộng đồng yêu điện ảnh Marvel.</p>
-        <button class="back-to-top" id="backToTopBtn" aria-label="Lên đầu trang">↑</button>
+        <p>© 2026 Spider-Man Marvel Fan Event • Aeon Mall Binh Duong Canary. Designed for the Marvel cinema community.</p>
+        <button class="back-to-top" id="backToTopBtn" aria-label="Back to top">↑</button>
       </div>
     </div>
   </footer>
 
-  <!-- Popup Đăng ký vé — Chọn ghế (Phong cách Figma) -->
+  <!-- Ticket Registration & Seat Selection Modal -->
   <div id="bookingModal" class="modal-backdrop" aria-hidden="true">
     <div class="modal-dialog booking-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="closeModalBtn" aria-label="Đóng">&times;</button>
+      <button class="modal-close" id="closeModalBtn" aria-label="Close">&times;</button>
       <div class="modal-header">
-        <span class="eyebrow">TICKET REGISTRATION • 31/10 (OCT 31)</span>
-        <h3 id="modalTitle">ĐĂNG KÝ VÉ — CHỌN GHẾ NGỒI</h3>
+        <span class="eyebrow">TICKET REGISTRATION • OCT 31</span>
+        <h3 id="modalTitle">TICKET REGISTRATION — SELECT YOUR SEATS</h3>
         <div class="booking-context">
-          <span id="selectedTheaterText">CGV Aeon Mall Bình Dương Canary</span>
+          <span id="selectedTheaterText">CGV Aeon Mall Binh Duong Canary</span>
           <span>•</span>
           <span id="selectedTimeText">19:30 • IMAX</span>
         </div>
         <div class="booking-showtime-bar">
-          <button type="button" class="modal-time-chip" data-time="09:30 • Khai mạc">09:30</button>
+          <button type="button" class="modal-time-chip" data-time="09:30 • Opening">09:30</button>
           <button type="button" class="modal-time-chip" data-time="13:30 • 2D">13:30</button>
           <button type="button" class="modal-time-chip" data-time="16:30 • IMAX">16:30</button>
           <button type="button" class="modal-time-chip active" data-time="19:30 • IMAX">19:30 • IMAX</button>
@@ -317,45 +314,45 @@
       <div class="booking-layout" id="bookingLayout">
         <div class="booking-seat-panel">
           <div class="cinema-screen-wrap">
-            <div class="cinema-screen">MÀN HÌNH IMAX • AEON CANARY</div>
+            <div class="cinema-screen">IMAX SCREEN • AEON CANARY</div>
           </div>
           <div id="seatMap" class="seat-map"></div>
           <div class="seat-legend">
-            <div class="legend-item"><span class="seat-sample available"></span><span>Thường (110.000đ)</span></div>
-            <div class="legend-item"><span class="seat-sample vip"></span><span>VIP (150.000đ)</span></div>
-            <div class="legend-item"><span class="seat-sample selected"></span><span>Đang chọn</span></div>
-            <div class="legend-item"><span class="seat-sample occupied"></span><span>Đã đặt</span></div>
+            <div class="legend-item"><span class="seat-sample available"></span><span>Standard (110,000 VND)</span></div>
+            <div class="legend-item"><span class="seat-sample vip"></span><span>VIP (150,000 VND)</span></div>
+            <div class="legend-item"><span class="seat-sample selected"></span><span>Selected</span></div>
+            <div class="legend-item"><span class="seat-sample occupied"></span><span>Occupied</span></div>
           </div>
         </div>
         <div class="booking-summary-panel">
-          <h4>THÔNG TIN ĐĂNG KÝ</h4>
+          <h4>REGISTRATION DETAILS</h4>
           <div class="booking-field">
-            <label for="buyerName">Họ và tên</label>
-            <input type="text" id="buyerName" placeholder="Nhập họ tên của bạn..." />
+            <label for="buyerName">Full Name</label>
+            <input type="text" id="buyerName" placeholder="Enter your full name..." />
           </div>
           <div class="booking-field">
-            <label for="buyerPhone">Số điện thoại / Email</label>
-            <input type="text" id="buyerPhone" placeholder="VD: 090x xxx xxx" />
+            <label for="buyerPhone">Phone Number / Email</label>
+            <input type="text" id="buyerPhone" placeholder="e.g. +84 90x xxx xxx" />
           </div>
           <div class="booking-field">
-            <label>Ghế đã chọn</label>
+            <label>Selected Seats</label>
             <div id="selectedSeatsList" class="selected-seat-tags">
-              <span style="color: var(--text-muted); font-size: 0.85rem;">Chưa chọn ghế</span>
+              <span style="color: var(--text-muted); font-size: 0.85rem;">No seats selected</span>
             </div>
           </div>
           <div class="booking-price-row">
-            <span style="color: var(--text-muted); font-size: 0.9rem;">Tổng thanh toán:</span>
-            <strong id="totalPriceText" style="color: var(--gold); font-size: 1.35rem;">0đ</strong>
+            <span style="color: var(--text-muted); font-size: 0.9rem;">Total Payment:</span>
+            <strong id="totalPriceText" style="color: var(--gold); font-size: 1.35rem;">0 VND</strong>
           </div>
-          <button id="confirmBookingBtn" class="btn btn-primary btn-block" disabled>Xác nhận đăng ký vé ↗</button>
+          <button id="confirmBookingBtn" class="btn btn-primary btn-block" disabled>Confirm Ticket Registration ↗</button>
         </div>
       </div>
       <div id="bookingSuccess" class="booking-ticket-success">
-        <span class="eyebrow">ĐĂNG KÝ THÀNH CÔNG</span>
-        <h3>VÉ ĐIỆN TỬ SPIDER-MAN FAN NIGHT</h3>
+        <span class="eyebrow">REGISTRATION CONFIRMED</span>
+        <h3>SPIDER-MAN FAN NIGHT E-TICKET</h3>
         <div class="ticket-code-box" id="ticketCodeText">SM-000000</div>
         <p id="ticketSuccessDetail" style="color: #cbd5e1; line-height: 1.7; margin-bottom: 1.5rem;"></p>
-        <button type="button" id="closeSuccessBtn" class="btn btn-primary btn-lg">Hoàn tất</button>
+        <button type="button" id="closeSuccessBtn" class="btn btn-primary btn-lg">Done</button>
       </div>
     </div>
   </div>

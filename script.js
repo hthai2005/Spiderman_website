@@ -22,7 +22,7 @@ const closeSuccessBtn = document.getElementById("closeSuccessBtn");
 const buyerNameInput = document.getElementById("buyerName");
 const buyerPhoneInput = document.getElementById("buyerPhone");
 
-const DEFAULT_THEATER = "CGV Aeon Mall Bình Dương Canary";
+const DEFAULT_THEATER = "CGV Aeon Mall Binh Duong Canary";
 const DEFAULT_TIME = "19:30 • IMAX";
 
 const ROWS = ["A", "B", "C", "D", "E", "F"];
@@ -36,7 +36,7 @@ const PRICE_VIP = 150000;
 let selectedSeats = new Map(); // seatId -> price
 
 function formatVND(amount) {
-  return amount.toLocaleString("vi-VN") + "đ";
+  return amount.toLocaleString("en-US") + " VND";
 }
 
 function renderSeatMap() {
@@ -99,8 +99,8 @@ function updateSummary() {
   if (!selectedSeatsList || !totalPriceText || !confirmBookingBtn) return;
 
   if (selectedSeats.size === 0) {
-    selectedSeatsList.innerHTML = `<span style="color: var(--text-muted); font-size: 0.85rem;">Chưa chọn ghế</span>`;
-    totalPriceText.textContent = "0đ";
+    selectedSeatsList.innerHTML = `<span style="color: var(--text-muted); font-size: 0.85rem;">No seats selected</span>`;
+    totalPriceText.textContent = "0 VND";
     confirmBookingBtn.disabled = true;
     return;
   }
@@ -170,19 +170,19 @@ if (modal) {
 if (confirmBookingBtn) {
   confirmBookingBtn.addEventListener("click", () => {
     const seats = Array.from(selectedSeats.keys()).join(", ");
-    const total = totalPriceText ? totalPriceText.textContent : "0đ";
+    const total = totalPriceText ? totalPriceText.textContent : "0 VND";
     const theater = selectedTheaterText ? selectedTheaterText.textContent : DEFAULT_THEATER;
     const time = selectedTimeText ? selectedTimeText.textContent : DEFAULT_TIME;
-    const buyerName = buyerNameInput && buyerNameInput.value.trim() ? buyerNameInput.value.trim() : "Fan Spider-Man";
+    const buyerName = buyerNameInput && buyerNameInput.value.trim() ? buyerNameInput.value.trim() : "Spider-Man Fan";
     const code = "SM-" + Math.floor(100000 + Math.random() * 900000);
 
     if (bookingLayoutEl && bookingSuccessEl && ticketCodeEl && ticketDetailEl) {
       bookingLayoutEl.style.display = "none";
       ticketCodeEl.textContent = code;
-      ticketDetailEl.innerHTML = `<strong>${buyerName}</strong> • ${theater}<br>Ngày 31/10 • Suất <strong>${time}</strong><br>Ghế: <strong>${seats}</strong> • Tổng: <strong style="color: var(--gold);">${total}</strong>`;
+      ticketDetailEl.innerHTML = `<strong>${buyerName}</strong> • ${theater}<br>Oct 31 • Showtime <strong>${time}</strong><br>Seats: <strong>${seats}</strong> • Total: <strong style="color: var(--gold);">${total}</strong>`;
       bookingSuccessEl.classList.add("show");
     } else {
-      alert(`Đặt vé thành công!\n\nMã vé: ${code}\nRạp: ${theater}\nSuất chiếu: ${time}\nGhế: ${seats}\nTổng tiền: ${total}`);
+      alert(`Booking confirmed!\n\nTicket Code: ${code}\nTheater: ${theater}\nShowtime: ${time}\nSeats: ${seats}\nTotal: ${total}`);
       closeModal();
     }
   });
@@ -199,10 +199,15 @@ const TIMELINE_MOVIES = [
     releaseOrder: 1,
     storyOrder: 1,
     director: "Sam Raimi",
-    duration: "121 phút",
+    duration: "121 min",
     title: "Spider-Man",
+<<<<<<< HEAD
     image: "Pic_For_Trilogy/SpiderMan_1-Tobey.jpg",
     desc: "Peter Parker bị nhện biến đổi gen cắn, học được bài học 'Sức mạnh càng lớn, trách nhiệm càng cao' và đối đầu Green Goblin.",
+=======
+    image: "images/raw_9.png",
+    desc: "Bitten by a genetically modified spider, Peter Parker learns 'With great power comes great responsibility' and faces the Green Goblin.",
+>>>>>>> ea4d880 (no message)
     cast: [
       { name: "Tobey Maguire", role: "Peter Parker / Spider-Man", initials: "TM" },
       { name: "Kirsten Dunst", role: "Mary Jane Watson", initials: "KD" },
@@ -219,10 +224,15 @@ const TIMELINE_MOVIES = [
     releaseOrder: 2,
     storyOrder: 2,
     director: "Sam Raimi",
-    duration: "127 phút",
+    duration: "127 min",
     title: "Spider-Man 2",
+<<<<<<< HEAD
     image: "Pic_For_Trilogy/SpiderMan_2-Tobey.jpg",
     desc: "Peter giằng xé giữa cuộc sống cá nhân và sứ mệnh Người Nhện trước khi đối đầu Tiến sĩ Bạch Tuộc (Doc Ock).",
+=======
+    image: "images/raw_8.jpeg",
+    desc: "Torn between his personal life and his duty as Spider-Man, Peter must rise to stop Doctor Octopus (Doc Ock).",
+>>>>>>> ea4d880 (no message)
     cast: [
       { name: "Tobey Maguire", role: "Peter Parker / Spider-Man", initials: "TM" },
       { name: "Alfred Molina", role: "Otto Octavius / Doc Ock", initials: "AM" },
@@ -239,10 +249,15 @@ const TIMELINE_MOVIES = [
     releaseOrder: 3,
     storyOrder: 3,
     director: "Sam Raimi",
-    duration: "139 phút",
+    duration: "139 min",
     title: "Spider-Man 3",
+<<<<<<< HEAD
     image: "Pic_For_Trilogy/SpiderMan_3-Tobey.jpg",
     desc: "Bộ giáp cộng sinh đen Symbiote khuếch đại mặt tối của Peter khi đối mặt Sandman, New Goblin và Venom.",
+=======
+    image: "images/raw_3.png",
+    desc: "The black Symbiote suit amplifies Peter's darker side as he confronts Sandman, New Goblin, and Venom.",
+>>>>>>> ea4d880 (no message)
     cast: [
       { name: "Tobey Maguire", role: "Peter Parker / Spider-Man", initials: "TM" },
       { name: "Topher Grace", role: "Eddie Brock / Venom", initials: "TG" },
@@ -259,10 +274,15 @@ const TIMELINE_MOVIES = [
     releaseOrder: 4,
     storyOrder: 4,
     director: "Marc Webb",
-    duration: "136 phút",
+    duration: "136 min",
     title: "The Amazing Spider-Man",
+<<<<<<< HEAD
     image: "Pic_For_Trilogy/The_Amazing_SpiderMan_1-Andrew.jpg",
     desc: "Peter lần theo bí mật chiếc cặp của cha tại Oscorp, yêu Gwen Stacy và ngăn chặn Tiến sĩ Curt Connors (The Lizard).",
+=======
+    image: "images/raw_9.png",
+    desc: "Peter uncovers secrets inside his father's briefcase at Oscorp, falls for Gwen Stacy, and stops Dr. Curt Connors (The Lizard).",
+>>>>>>> ea4d880 (no message)
     cast: [
       { name: "Andrew Garfield", role: "Peter Parker / Spider-Man", initials: "AG" },
       { name: "Emma Stone", role: "Gwen Stacy", initials: "ES" },
@@ -278,10 +298,15 @@ const TIMELINE_MOVIES = [
     releaseOrder: 5,
     storyOrder: 5,
     director: "Marc Webb",
-    duration: "142 phút",
+    duration: "142 min",
     title: "The Amazing Spider-Man 2",
+<<<<<<< HEAD
     image: "Pic_For_Trilogy/The_Amazing_SpiderMan_2-Andrew.jpg",
     desc: "Đối đầu Electro và Green Goblin, đồng thời trải qua mất mát lớn nhất cuộc đời tại tháp đồng hồ.",
+=======
+    image: "images/raw_8.jpeg",
+    desc: "Facing Electro and Green Goblin, Peter endures the most heartbreaking loss of his life at the clock tower.",
+>>>>>>> ea4d880 (no message)
     cast: [
       { name: "Andrew Garfield", role: "Peter Parker / Spider-Man", initials: "AG" },
       { name: "Emma Stone", role: "Gwen Stacy", initials: "ES" },
@@ -298,10 +323,10 @@ const TIMELINE_MOVIES = [
     releaseOrder: 6,
     storyOrder: 6,
     director: "Jon Watts",
-    duration: "133 phút",
+    duration: "133 min",
     title: "Spider-Man: Homecoming",
     image: "images/raw_9.png",
-    desc: "Cậu học sinh Queens được Tony Stark dìu dắt và tự khẳng định bản thân khi đánh bại Vulture.",
+    desc: "A high school student from Queens, mentored by Tony Stark, proves his worth by defeating the Vulture.",
     cast: [
       { name: "Tom Holland", role: "Peter Parker / Spider-Man", initials: "TH" },
       { name: "Robert Downey Jr.", role: "Tony Stark / Iron Man", img: "images/raw_5.jpeg" },
@@ -318,10 +343,10 @@ const TIMELINE_MOVIES = [
     releaseOrder: 7,
     storyOrder: 7,
     director: "Jon Watts",
-    duration: "129 phút",
+    duration: "129 min",
     title: "Spider-Man: Far From Home",
     image: "images/raw_8.jpeg",
-    desc: "Chuyến dã ngoại châu Âu biến thành cuộc chiến chống lại ảo ảnh của Mysterio và bị lộ danh tính.",
+    desc: "A European school trip turns into a battle against Mysterio's illusions and ends with his secret identity exposed.",
     cast: [
       { name: "Tom Holland", role: "Peter Parker / Spider-Man", initials: "TH" },
       { name: "Jake Gyllenhaal", role: "Quentin Beck / Mysterio", img: "images/raw_12.jpeg" },
@@ -337,11 +362,11 @@ const TIMELINE_MOVIES = [
     releaseOrder: 8,
     storyOrder: 8,
     director: "Jon Watts",
-    duration: "148 phút",
+    duration: "148 min",
     isConvergence: true,
     title: "Spider-Man: No Way Home",
     image: "images/raw_10.png",
-    desc: "Cả 3 thế hệ Người Nhện (Tobey, Andrew, Tom) cùng hội tụ tại Tượng Nữ Thần Tự Do để giải cứu Đa Vũ Trụ.",
+    desc: "All three Spider-Men (Tobey, Andrew, Tom) unite at the Statue of Liberty to save the Multiverse.",
     cast: [
       { name: "Tom Holland", role: "Peter Parker (MCU)", initials: "TH" },
       { name: "Tobey Maguire", role: "Peter Parker (Earth-96283)", initials: "TM" },
@@ -362,12 +387,12 @@ const TIMELINE_MOVIES = [
     duration: "Special Cut",
     title: "Spider-Man: Brand New Day",
     image: "images/raw_3.png",
-    desc: "Khởi đầu mới cô độc nhưng kiên cường của Peter Parker với bộ giáp xanh đỏ cổ điển.",
+    desc: "A solitary yet resilient new beginning for Peter Parker in his classic red-and-blue suit.",
     cast: [
       { name: "Tom Holland", role: "Peter Parker / Spider-Man", initials: "TH" },
       { name: "Zendaya", role: "Michelle 'MJ' Jones", img: "images/raw_11.png" },
       { name: "Mark Ruffalo", role: "Bruce Banner / Hulk", img: "images/raw_2.png" },
-      { name: "Sadie Sink", role: "Nhân vật mới", img: "images/raw_6.png" }
+      { name: "Sadie Sink", role: "Mystery Character", img: "images/raw_6.png" }
     ]
   },
   {
@@ -530,7 +555,7 @@ function getFilteredSortedMovies() {
 function updateStoryDetail(movie) {
   if (!movie) return;
   if (storyDetailUniverse) storyDetailUniverse.textContent = `${movie.year} • ${movie.actor} (${movie.universe})`;
-  if (storyDetailMeta) storyDetailMeta.textContent = `Đạo diễn: ${movie.director} • ${movie.duration}`;
+  if (storyDetailMeta) storyDetailMeta.textContent = `Director: ${movie.director} • ${movie.duration}`;
   if (storyDetailTitle) storyDetailTitle.textContent = movie.title;
   if (storyDetailDesc) storyDetailDesc.textContent = movie.desc;
   if (storyDetailCast) {
