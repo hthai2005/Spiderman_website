@@ -201,13 +201,8 @@ const TIMELINE_MOVIES = [
     director: "Sam Raimi",
     duration: "121 min",
     title: "Spider-Man",
-<<<<<<< HEAD
     image: "Pic_For_Trilogy/SpiderMan_1-Tobey.jpg",
-    desc: "Peter Parker bị nhện biến đổi gen cắn, học được bài học 'Sức mạnh càng lớn, trách nhiệm càng cao' và đối đầu Green Goblin.",
-=======
-    image: "images/raw_9.png",
     desc: "Bitten by a genetically modified spider, Peter Parker learns 'With great power comes great responsibility' and faces the Green Goblin.",
->>>>>>> ea4d880 (no message)
     cast: [
       { name: "Tobey Maguire", role: "Peter Parker / Spider-Man", initials: "TM" },
       { name: "Kirsten Dunst", role: "Mary Jane Watson", initials: "KD" },
@@ -226,13 +221,8 @@ const TIMELINE_MOVIES = [
     director: "Sam Raimi",
     duration: "127 min",
     title: "Spider-Man 2",
-<<<<<<< HEAD
     image: "Pic_For_Trilogy/SpiderMan_2-Tobey.jpg",
-    desc: "Peter giằng xé giữa cuộc sống cá nhân và sứ mệnh Người Nhện trước khi đối đầu Tiến sĩ Bạch Tuộc (Doc Ock).",
-=======
-    image: "images/raw_8.jpeg",
     desc: "Torn between his personal life and his duty as Spider-Man, Peter must rise to stop Doctor Octopus (Doc Ock).",
->>>>>>> ea4d880 (no message)
     cast: [
       { name: "Tobey Maguire", role: "Peter Parker / Spider-Man", initials: "TM" },
       { name: "Alfred Molina", role: "Otto Octavius / Doc Ock", initials: "AM" },
@@ -251,13 +241,8 @@ const TIMELINE_MOVIES = [
     director: "Sam Raimi",
     duration: "139 min",
     title: "Spider-Man 3",
-<<<<<<< HEAD
     image: "Pic_For_Trilogy/SpiderMan_3-Tobey.jpg",
-    desc: "Bộ giáp cộng sinh đen Symbiote khuếch đại mặt tối của Peter khi đối mặt Sandman, New Goblin và Venom.",
-=======
-    image: "images/raw_3.png",
     desc: "The black Symbiote suit amplifies Peter's darker side as he confronts Sandman, New Goblin, and Venom.",
->>>>>>> ea4d880 (no message)
     cast: [
       { name: "Tobey Maguire", role: "Peter Parker / Spider-Man", initials: "TM" },
       { name: "Topher Grace", role: "Eddie Brock / Venom", initials: "TG" },
@@ -276,13 +261,8 @@ const TIMELINE_MOVIES = [
     director: "Marc Webb",
     duration: "136 min",
     title: "The Amazing Spider-Man",
-<<<<<<< HEAD
     image: "Pic_For_Trilogy/The_Amazing_SpiderMan_1-Andrew.jpg",
-    desc: "Peter lần theo bí mật chiếc cặp của cha tại Oscorp, yêu Gwen Stacy và ngăn chặn Tiến sĩ Curt Connors (The Lizard).",
-=======
-    image: "images/raw_9.png",
     desc: "Peter uncovers secrets inside his father's briefcase at Oscorp, falls for Gwen Stacy, and stops Dr. Curt Connors (The Lizard).",
->>>>>>> ea4d880 (no message)
     cast: [
       { name: "Andrew Garfield", role: "Peter Parker / Spider-Man", initials: "AG" },
       { name: "Emma Stone", role: "Gwen Stacy", initials: "ES" },
@@ -300,13 +280,8 @@ const TIMELINE_MOVIES = [
     director: "Marc Webb",
     duration: "142 min",
     title: "The Amazing Spider-Man 2",
-<<<<<<< HEAD
     image: "Pic_For_Trilogy/The_Amazing_SpiderMan_2-Andrew.jpg",
-    desc: "Đối đầu Electro và Green Goblin, đồng thời trải qua mất mát lớn nhất cuộc đời tại tháp đồng hồ.",
-=======
-    image: "images/raw_8.jpeg",
     desc: "Facing Electro and Green Goblin, Peter endures the most heartbreaking loss of his life at the clock tower.",
->>>>>>> ea4d880 (no message)
     cast: [
       { name: "Andrew Garfield", role: "Peter Parker / Spider-Man", initials: "AG" },
       { name: "Emma Stone", role: "Gwen Stacy", initials: "ES" },

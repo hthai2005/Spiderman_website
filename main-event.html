@@ -1,92 +1,90 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Spider-Man Marvel Fan Event | TP.HCM</title>
+  <title>Spider-Man Marvel Fan Event | Ho Chi Minh City</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
-  <link rel="stylesheet" href="styles-additions.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles-additions.css?v=9" />
 </head>
 
 <body>
-  <!-- Header Mobile/Tablet cho trang chủ (ẩn trên desktop để giữ nguyên Key Art Figma) -->
+  <!-- Mobile/Tablet Header for Main Event (hidden on desktop to preserve Figma Key Art) -->
   <header class="subpage-header home-mobile-header">
     <a href="index.html" class="subpage-brand">
       <span class="subpage-brand-badge">MARVEL</span>
       <span class="subpage-brand-sub">SPIDER-MAN FAN NIGHT</span>
     </a>
-    <button class="hamburger-btn" id="hamburgerBtn" aria-label="Mở menu" aria-expanded="false">
+    <button class="hamburger-btn" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </header>
   <div class="mobile-nav-drawer" id="mobileNavDrawer">
-    <a href="index.html">Trang chủ</a>
+    <a href="index.html">Home</a>
     <a href="trilogy.html">The Spider-Man Trilogy</a>
     <a href="cast.html">Cast</a>
     <a href="cinemas.html">Cinemas &amp; Showtimes</a>
-    <button type="button" class="open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX">🎟️ Ticket Registration ↗</button>
+    <button type="button" class="open-booking-btn" data-theater="CGV Aeon Mall Binh Duong Canary" data-time="19:30 • IMAX">🎟️ Ticket Registration ↗</button>
   </div>
 
-  <!-- 1. Main Event: Cinematic Key Art 2x (Dùng chính Header & Nút bấm thiết kế trên Figma) -->
+  <!-- 1. Main Event: Cinematic Key Art 2x -->
   <section id="hero" class="hero">
     <div class="hero-art-stage">
       <img src="images/hero-key-art.png" alt="Spider-Man Fan Night - Cinematic Key Art" class="hero-bg-img" />
-      <!-- Các nút điều hướng trên Header Figma -> tách sang các trang riêng -->
-      <a href="index.html" class="hotspot-btn hotspot-nav-logo" aria-label="Trang chủ"
-        title="Marvel | Spider-Man Fan Night - Trang chủ"></a>
+      <a href="index.html" class="hotspot-btn hotspot-nav-logo" aria-label="Home"
+        title="Marvel | Spider-Man Fan Night - Home"></a>
       <a href="trilogy.html" class="hotspot-btn hotspot-nav-trilogy" aria-label="The Spider-Man Trilogy"
         title="The Spider-Man Trilogy"></a>
-      <a href="cast.html" class="hotspot-btn hotspot-nav-cast" aria-label="Cast" title="Dàn diễn viên"></a>
+      <a href="cast.html" class="hotspot-btn hotspot-nav-cast" aria-label="Cast" title="All-Star Cast"></a>
       <a href="cinemas.html" class="hotspot-btn hotspot-nav-cinemas" aria-label="Cinemas &amp; Showtimes"
-        title="Rạp chiếu &amp; Giờ chiếu"></a>
+        title="Cinemas &amp; Showtimes"></a>
       <button type="button" class="hotspot-btn hotspot-nav-ticket open-booking-btn"
-        data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX" aria-label="Ticket Registration"
-        title="Đăng ký mua vé"></button>
-      <!-- 2 nút CTA chính trên Key Art -->
+        data-theater="CGV Aeon Mall Binh Duong Canary" data-time="19:30 • IMAX" aria-label="Ticket Registration"
+        title="Register for Tickets"></button>
       <button type="button" class="hotspot-btn hotspot-ticket open-booking-btn"
-        data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX" aria-label="Ticket Registration"
-        title="Đăng ký mua vé"></button>
+        data-theater="CGV Aeon Mall Binh Duong Canary" data-time="19:30 • IMAX" aria-label="Ticket Registration"
+        title="Register for Tickets"></button>
       <button type="button" class="hotspot-btn hotspot-explore open-storyline-btn" aria-label="Explore the Trilogy"
-        title="Khám phá Storyline 3 Người Nhện"></button>
+        title="Explore the Spider-Man Multiverse Storyline"></button>
     </div>
     <div class="mobile-cta-strip">
       <button type="button" class="btn btn-primary open-booking-btn"
-        data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX">
-        🎟️ Đặt vé ngay ↗
+        data-theater="CGV Aeon Mall Binh Duong Canary" data-time="19:30 • IMAX">
+        🎟️ Book Tickets Now ↗
       </button>
       <button type="button" class="btn btn-outline open-storyline-btn">
-        🕸️ Khám phá Storyline
+        🕸️ Explore Storyline
       </button>
     </div>
   </section>
 
-  <!-- Section: WE ARE ALL SPIDER-PEOPLE (Cinematic CTA cuối trang) -->
+  <!-- Section: WE ARE ALL SPIDER-PEOPLE -->
   <section class="spiderpeople-section">
     <div class="spiderpeople-bg-art">
       <div class="spiderpeople-overlay"></div>
       <div class="container spiderpeople-inner">
         <span class="eyebrow">SPIDER-MAN FAN EVENT • OCT 31 • AEON CANARY</span>
         <h2 class="spiderpeople-title">WE ARE ALL<br><span class="spiderpeople-highlight">SPIDER-PEOPLE.</span></h2>
-        <p class="spiderpeople-desc">Dù bạn lớn lên cùng Tobey, trưởng thành với Andrew hay đồng hành cùng Tom — đêm nay chúng ta cùng ngồi lại dưới một mạng nhện. Hãy là một phần của lịch sử.</p>
+        <p class="spiderpeople-desc">Whether you grew up with Tobey, came of age with Andrew, or swung into the MCU with Tom — tonight we unite under one web. Be a part of history.</p>
         <div class="spiderpeople-actions">
-          <button type="button" class="btn btn-primary btn-lg open-booking-btn" data-theater="CGV Aeon Mall Bình Dương Canary" data-time="19:30 • IMAX">
-            🎟️ Đặt vé ngay — 31/10 ↗
+          <button type="button" class="btn btn-primary btn-lg open-booking-btn" data-theater="CGV Aeon Mall Binh Duong Canary" data-time="19:30 • IMAX">
+            🎟️ Book Tickets — Oct 31 ↗
           </button>
           <a href="trilogy.html" class="btn btn-outline btn-lg">
-            Khám phá Trilogy →
+            Explore the Trilogy →
           </a>
         </div>
         <div class="spiderpeople-stats-bar">
-          <div class="sp-stat"><strong>3</strong><span>Thế hệ Spider-Man</span></div>
-          <div class="sp-stat"><strong>8+</strong><span>Bộ phim kinh điển</span></div>
-          <div class="sp-stat"><strong>1 đêm</strong><span>Huyền thoại hội tụ</span></div>
-          <div class="sp-stat"><strong>IMAX</strong><span>Trải nghiệm đỉnh cao</span></div>
+          <div class="sp-stat"><strong>3</strong><span>Spider-Man Generations</span></div>
+          <div class="sp-stat"><strong>8+</strong><span>Iconic Films</span></div>
+          <div class="sp-stat"><strong>1 Night</strong><span>Legends Unite</span></div>
+          <div class="sp-stat"><strong>IMAX</strong><span>Ultimate Experience</span></div>
         </div>
       </div>
     </div>
@@ -119,27 +117,27 @@
       </div>
       <div class="footer-divider"></div>
       <div class="footer-bottom">
-        <p>© 2026 Spider-Man Marvel Fan Event • Aeon Mall Bình Dương Canary. Thiết kế dành cho cộng đồng yêu điện ảnh Marvel.</p>
-        <button class="back-to-top" id="backToTopBtn" aria-label="Lên đầu trang" title="Lên đầu trang">↑</button>
+        <p>© 2026 Spider-Man Marvel Fan Event • Aeon Mall Binh Duong Canary. Designed for the Marvel cinema community.</p>
+        <button class="back-to-top" id="backToTopBtn" aria-label="Back to top" title="Back to top">↑</button>
       </div>
     </div>
   </footer>
 
-  <!-- Popup Đăng ký vé — Chọn ghế (Phong cách Figma) -->
+  <!-- Ticket Registration & Seat Selection Modal -->
   <div id="bookingModal" class="modal-backdrop" aria-hidden="true">
     <div class="modal-dialog booking-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="closeModalBtn" aria-label="Đóng">&times;</button>
+      <button class="modal-close" id="closeModalBtn" aria-label="Close">&times;</button>
 
       <div class="modal-header">
-        <span class="eyebrow">TICKET REGISTRATION • 31/10 (OCT 31)</span>
-        <h3 id="modalTitle">ĐĂNG KÝ VÉ — CHỌN GHẾ NGỒI</h3>
+        <span class="eyebrow">TICKET REGISTRATION • OCT 31</span>
+        <h3 id="modalTitle">TICKET REGISTRATION — SELECT YOUR SEATS</h3>
         <div class="booking-context">
-          <span id="selectedTheaterText">CGV Aeon Mall Bình Dương Canary</span>
+          <span id="selectedTheaterText">CGV Aeon Mall Binh Duong Canary</span>
           <span>•</span>
           <span id="selectedTimeText">19:30 • IMAX</span>
         </div>
         <div class="booking-showtime-bar">
-          <button type="button" class="modal-time-chip" data-time="09:30 • Khai mạc">09:30</button>
+          <button type="button" class="modal-time-chip" data-time="09:30 • Opening">09:30</button>
           <button type="button" class="modal-time-chip" data-time="13:30 • 2D">13:30</button>
           <button type="button" class="modal-time-chip" data-time="16:30 • IMAX">16:30</button>
           <button type="button" class="modal-time-chip active" data-time="19:30 • IMAX">19:30 • IMAX</button>
@@ -150,130 +148,54 @@
       <div class="booking-layout" id="bookingLayout">
         <div class="booking-seat-panel">
           <div class="cinema-screen-wrap">
-            <div class="cinema-screen">MÀN HÌNH IMAX • AEON CANARY</div>
+            <div class="cinema-screen">IMAX SCREEN • AEON CANARY</div>
           </div>
           <div id="seatMap" class="seat-map"></div>
           <div class="seat-legend">
-            <div class="legend-item"><span class="seat-sample available"></span><span>Thường (110.000đ)</span></div>
-            <div class="legend-item"><span class="seat-sample vip"></span><span>VIP (150.000đ)</span></div>
-            <div class="legend-item"><span class="seat-sample selected"></span><span>Đang chọn</span></div>
-            <div class="legend-item"><span class="seat-sample occupied"></span><span>Đã đặt</span></div>
+            <div class="legend-item"><span class="seat-sample available"></span><span>Standard (110,000 VND)</span></div>
+            <div class="legend-item"><span class="seat-sample vip"></span><span>VIP (150,000 VND)</span></div>
+            <div class="legend-item"><span class="seat-sample selected"></span><span>Selected</span></div>
+            <div class="legend-item"><span class="seat-sample occupied"></span><span>Occupied</span></div>
           </div>
         </div>
 
         <div class="booking-summary-panel">
-          <h4>THÔNG TIN ĐĂNG KÝ</h4>
+          <h4>REGISTRATION DETAILS</h4>
           <div class="booking-field">
-            <label for="buyerName">Họ và tên</label>
-            <input type="text" id="buyerName" placeholder="Nhập họ tên của bạn..." />
+            <label for="buyerName">Full Name</label>
+            <input type="text" id="buyerName" placeholder="Enter your full name..." />
           </div>
           <div class="booking-field">
-            <label for="buyerPhone">Số điện thoại / Email</label>
-            <input type="text" id="buyerPhone" placeholder="VD: 090x xxx xxx" />
+            <label for="buyerPhone">Phone Number / Email</label>
+            <input type="text" id="buyerPhone" placeholder="e.g. +84 90x xxx xxx" />
           </div>
           <div class="booking-field">
-            <label>Ghế đã chọn</label>
+            <label>Selected Seats</label>
             <div id="selectedSeatsList" class="selected-seat-tags">
-              <span style="color: var(--text-muted); font-size: 0.85rem;">Chưa chọn ghế</span>
+              <span style="color: var(--text-muted); font-size: 0.85rem;">No seats selected</span>
             </div>
           </div>
           <div class="booking-price-row">
-            <span style="color: var(--text-muted); font-size: 0.9rem;">Tổng thanh toán:</span>
-            <strong id="totalPriceText" style="color: var(--gold); font-size: 1.35rem;">0đ</strong>
+            <span style="color: var(--text-muted); font-size: 0.9rem;">Total Payment:</span>
+            <strong id="totalPriceText" style="color: var(--gold); font-size: 1.35rem;">0 VND</strong>
           </div>
           <button id="confirmBookingBtn" class="btn btn-primary btn-block" disabled>
-            Xác nhận đăng ký vé ↗
+            Confirm Ticket Registration ↗
           </button>
         </div>
       </div>
 
       <div id="bookingSuccess" class="booking-ticket-success">
-        <span class="eyebrow">ĐĂNG KÝ THÀNH CÔNG</span>
-        <h3>VÉ ĐIỆN TỬ SPIDER-MAN FAN NIGHT</h3>
+        <span class="eyebrow">REGISTRATION CONFIRMED</span>
+        <h3>SPIDER-MAN FAN NIGHT E-TICKET</h3>
         <div class="ticket-code-box" id="ticketCodeText">SM-000000</div>
         <p id="ticketSuccessDetail" style="color: #cbd5e1; line-height: 1.7; margin-bottom: 1.5rem;"></p>
-        <button type="button" id="closeSuccessBtn" class="btn btn-primary btn-lg">Hoàn tất</button>
+        <button type="button" id="closeSuccessBtn" class="btn btn-primary btn-lg">Done</button>
       </div>
     </div>
   </div>
 
-  <!-- Popup Storyline Đa Vũ Trụ 3 Người Nhện -->
-  <div id="storylineModal" class="modal-backdrop" aria-hidden="true">
-    <div class="modal-dialog storyline-dialog" role="dialog" aria-modal="true" aria-labelledby="storylineModalTitle">
-      <button class="modal-close" id="closeStorylineBtn" aria-label="Đóng">&times;</button>
-
-      <div class="storyline-header">
-        <div>
-          <span class="eyebrow">EXPLORE MODE • SPIDER-MAN TIMELINE</span>
-          <h3 id="storylineModalTitle">THE SPIDER-MAN MULTIVERSE TIMELINE</h3>
-        </div>
-        <div class="storyline-toolbar-right">
-          <div class="order-switch" role="group" aria-label="Thứ tự thời gian">
-            <button type="button" class="order-btn active" data-story-order="release">Release Order</button>
-            <button type="button" class="order-btn" data-story-order="story">Story Order</button>
-          </div>
-          <div class="storyline-controls">
-            <button type="button" id="storyZoomOutBtn" class="btn btn-outline btn-sm">−</button>
-            <button type="button" id="storyZoomResetBtn" class="btn btn-outline btn-sm">100%</button>
-            <button type="button" id="storyZoomInBtn" class="btn btn-outline btn-sm">+</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="storyline-filter-bar">
-        <span class="filter-label">Lọc theo Người Nhện:</span>
-        <button type="button" class="filter-chip active" data-spider="all">Tất cả (4 Spider-Men)</button>
-        <button type="button" class="filter-chip" data-spider="tobey">Tobey Maguire</button>
-        <button type="button" class="filter-chip" data-spider="andrew">Andrew Garfield</button>
-        <button type="button" class="filter-chip" data-spider="tom">Tom Holland (MCU)</button>
-        <button type="button" class="filter-chip" data-spider="miles">Miles Morales</button>
-        <button type="button" class="filter-chip" data-spider="upcoming">Upcoming</button>
-      </div>
-
-      <div class="storyline-canvas-wrap" id="storylineCanvasWrap">
-        <button class="canvas-nav-btn left" id="canvasNavLeft" aria-label="Cuộn trái">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <button class="canvas-nav-btn right" id="canvasNavRight" aria-label="Cuộn phải">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
-        <button class="canvas-nav-btn up" id="canvasNavUp" aria-label="Cuộn lên">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
-        </button>
-        <button class="canvas-nav-btn down" id="canvasNavDown" aria-label="Cuộn xuống">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-        </button>
-        <div class="canvas-drag-hint" id="canvasDragHint">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          KÉO ĐỂ KHÁM PHÁ
-        </div>
-        <div class="storyline-canvas" id="storylineCanvas">
-          <div class="explore-timeline-track" id="storylineLanes"></div>
-        </div>
-        <div class="canvas-progress-track" id="canvasProgressTrack">
-          <div class="canvas-progress-thumb" id="canvasProgressThumb"></div>
-        </div>
-      </div>
-
-      <div class="storyline-footer-bar">
-        <div class="storyline-detail-bar" id="storylineDetailBar">
-          <div class="storyline-detail-top">
-            <div class="detail-badge" id="storyDetailUniverse">2002 • TOBEY MAGUIRE</div>
-            <div class="storyline-detail-meta" id="storyDetailMeta">Đạo diễn: Sam Raimi • 121 phút</div>
-          </div>
-          <h4 id="storyDetailTitle">Spider-Man (2002)</h4>
-          <p id="storyDetailDesc">Chọn một bộ phim trên dòng thời gian để xem chi tiết.</p>
-          <div class="storyline-cast-strip" id="storyDetailCast"></div>
-        </div>
-        <div class="storyline-nav-btns">
-          <button type="button" id="storyPrevBtn" class="btn btn-outline btn-sm">← Prev</button>
-          <button type="button" id="storyNextBtn" class="btn btn-outline btn-sm">Next →</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=9"></script>
 </body>
 
 </html>
